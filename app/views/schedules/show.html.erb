@@ -1,0 +1,30 @@
+<h1>予定詳細</h1>
+
+<p>
+  <strong>タイトル</strong><br>
+  <%= @schedule.title %>
+</p>
+
+<p>
+  <strong>開始日</strong><br>
+  <%= @schedule.start_date.strftime("%Y/%m/%d") %>
+</p>
+
+<p>
+  <strong>終了日</strong><br>
+  <%= @schedule.end_date.strftime("%Y/%m/%d") %>
+</p>
+
+<p>
+  <strong>終日</strong><br>
+  <%= @schedule.all_day ? "○" : "" %>
+</p>
+
+<p>
+  <strong>スケジュールメモ</strong><br>
+  <%= @schedule.memo %>
+</p>
+
+<%= link_to "一覧へ戻る", schedules_path %>
+
+<%= link_to "編集する", edit_schedule_path(@schedule) %>
